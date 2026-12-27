@@ -42,60 +42,29 @@ a{color:inherit;text-decoration:none}
   border-bottom:1px solid rgba(21,50,74,.08)
 }
 .wrap{width:min(1180px,calc(100% - 28px));margin:auto}
-.header{height:86px;display:flex;align-items:center;gap:18px}
-.brand{display:flex;align-items:center;gap:12px;min-width:0}
-.logo{width:190px;max-width:43vw;height:62px;object-fit:contain;object-position:left center;filter:drop-shadow(0 8px 18px rgba(14,165,233,.15))}
-.hours{color:var(--muted);font-size:13px;margin-top:2px}
+ .header{min-height:88px;display:flex;align-items:center;gap:16px;padding:8px 0}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.logo{width:78px;height:78px;object-fit:contain;flex:none;border-radius:16px}
+.brand-text{min-width:0}
+.brand-text h1{font-size:25px;font-weight:950;letter-spacing:-.045em;line-height:1.12;margin:0 0 4px}
+.brand-text p{color:var(--muted);font-size:14px;line-height:1.35;margin:0}
 .header-spacer{flex:1}
-.cart-btn{
-  border:1px solid rgba(21,50,74,.08);
-  background:linear-gradient(180deg,#ffffff,#eff8ff);
-  color:var(--text);border-radius:18px;padding:11px 14px;display:flex;gap:9px;align-items:center;font-weight:900;box-shadow:var(--shadow)
-}
+.cart-btn{flex:none;border:1px solid rgba(21,50,74,.08);background:linear-gradient(180deg,#ffffff,#eff8ff);color:var(--text);border-radius:15px;padding:10px 12px;display:flex;gap:7px;align-items:center;font-weight:900;box-shadow:0 8px 20px rgba(13,66,105,.08)}
 .badge{background:linear-gradient(180deg,var(--gold),#ffbf47);color:#14324a;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
-.hero{padding:40px 0 22px}
-.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:24px;align-items:stretch}
-.hero-card{
-  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(243,251,255,.96));
-  border:1px solid rgba(21,50,74,.08);
-  border-radius:30px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative
-}
-.hero-card:before{content:"";position:absolute;inset:auto -80px -80px auto;width:260px;height:260px;background:radial-gradient(circle,rgba(21,198,217,.22),transparent 65%)}
-.hero-card:after{content:"";position:absolute;left:-80px;top:-80px;width:240px;height:240px;background:radial-gradient(circle,rgba(14,165,233,.16),transparent 65%)}
 .eyebrow{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:rgba(14,165,233,.1);border:1px solid rgba(14,165,233,.18);color:#0277a6;font-size:12px;font-weight:900;letter-spacing:.07em;text-transform:uppercase}
-h1{font-size:clamp(34px,6vw,62px);line-height:.96;margin:18px 0 14px;letter-spacing:-.04em}
-.hero p{color:var(--muted);max-width:680px;font-size:16px;line-height:1.7}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.hero-btn{padding:13px 18px;border-radius:15px}
-.hero-note{margin-top:14px;color:#3c617b;font-size:13px;font-weight:700}
-.mini-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px;position:relative;z-index:1}
-.mini-stats .stat{padding:16px 14px;border-radius:18px;background:rgba(255,255,255,.72);border:1px solid rgba(21,50,74,.06)}
-.mini-stats strong{display:block;font-size:22px;line-height:1.1}
-.mini-stats span{display:block;margin-top:4px;color:var(--muted);font-size:12px;font-weight:700}
-.quick-info{display:grid;gap:12px}
-.info-tile{border-radius:22px;background:linear-gradient(145deg,#ffffff,#f4fbff);border:1px solid rgba(21,50,74,.08);padding:22px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow)}
-.icon{width:46px;height:46px;border-radius:15px;background:linear-gradient(180deg,rgba(21,198,217,.16),rgba(14,165,233,.12));display:grid;place-items:center;font-size:22px}
-.info-tile b{display:block;font-size:16px}
-.info-tile span{color:var(--muted);font-size:13px;line-height:1.5}
-.service-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.action-pill{border:1px solid rgba(21,50,74,.08);background:rgba(255,255,255,.88);color:var(--text);padding:11px 14px;border-radius:999px;font-weight:850;box-shadow:0 10px 24px rgba(13,66,105,.06)}
-.action-pill:hover{transform:translateY(-1px)}
-.help-banner{display:flex;justify-content:space-between;gap:14px;align-items:center;background:linear-gradient(180deg,#ffffff,#f6fbff);border:1px solid rgba(21,50,74,.08);border-radius:22px;padding:16px 18px;box-shadow:var(--shadow);margin-bottom:14px}
-.help-banner b{color:#0b87bf}
-.help-banner span{color:var(--muted);font-size:13px}
-.section-panel{background:rgba(255,255,255,.76);border:1px solid rgba(21,50,74,.08);border-radius:28px;padding:20px 18px 10px;box-shadow:var(--shadow);backdrop-filter:blur(10px)}
-.controls{display:grid;grid-template-columns:1fr auto;gap:12px;margin:12px 0 16px}
-.search{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:0 14px;box-shadow:0 8px 20px rgba(13,66,105,.05)}
-.search input{width:100%;background:none;border:0;outline:0;color:var(--text);padding:14px 0}
-.search input::placeholder{color:#8aa1b4}
-.sort{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px;padding:0 14px;box-shadow:0 8px 20px rgba(13,66,105,.05)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 26px}
-.chip{border:1px solid var(--line);background:#f6fbff;color:var(--muted);padding:9px 13px;border-radius:999px;font-weight:800;font-size:13px}
-.chip.active{background:linear-gradient(180deg,var(--aqua),var(--blue));border-color:transparent;color:#fff}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:10px 0 16px}
-.section-head h2{margin:0;font-size:28px}
+#catalogo{padding-top:20px;scroll-margin-top:100px}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 12px}
+.section-head h2{margin:0;font-size:24px;letter-spacing:-.03em}
 .section-head span{color:var(--muted);font-size:13px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-bottom:40px}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) 158px;gap:10px;margin:0 0 11px}
+.search{display:flex;align-items:center;gap:8px;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:0 12px}
+.search input{width:100%;min-width:0;background:none;border:0;outline:0;color:var(--text);padding:11px 0}
+.search input::placeholder{color:#708ba0}
+.sort{width:100%;min-width:0;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:13px;padding:0 9px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}
+.chip{flex:none;white-space:nowrap;border:1px solid var(--line);background:#fff;color:#45637b;padding:8px 12px;border-radius:999px;font-weight:800;font-size:13px}
+.chip.active{background:linear-gradient(180deg,var(--aqua),var(--blue));border-color:transparent;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-bottom:24px}
 .card{background:linear-gradient(180deg,#ffffff,#f5fbff);border:1px solid rgba(21,50,74,.08);border-radius:24px;overflow:hidden;box-shadow:0 14px 34px rgba(13,66,105,.10);transition:.22s transform,.22s border-color,.22s box-shadow}
 .card:hover{transform:translateY(-4px);border-color:#98dff0;box-shadow:0 22px 38px rgba(13,66,105,.14)}
 .photo-wrap{position:relative;aspect-ratio:1/1;background:#fff;overflow:hidden}
@@ -154,90 +123,79 @@ h1{font-size:clamp(34px,6vw,62px);line-height:.96;margin:18px 0 14px;letter-spac
 .floating-top{width:46px;height:46px;background:#14324a;color:#fff;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s}
 .floating-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
 @media (max-width:920px){
- .hero-grid{grid-template-columns:1fr}
- .quick-info{grid-template-columns:1fr 1fr}
- .mini-stats{grid-template-columns:repeat(2,1fr)}
  .grid{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:700px){
- .header{height:74px}.logo{width:155px;height:52px}.hours{display:none}
- .hero{padding-top:26px}.hero-card{padding:24px}.quick-info{grid-template-columns:1fr}
- .hero-actions{flex-direction:column}.hero-btn{width:100%}
- .controls{grid-template-columns:1fr}.sort{height:48px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}
- .section-panel{padding:16px 14px 8px}.help-banner{flex-direction:column;align-items:flex-start}
- .card-body{padding:12px}.title{font-size:14px;min-height:36px}.price{font-size:18px}
- .actions{grid-template-columns:1fr}.btn-secondary{display:none}.modal-grid{grid-template-columns:1fr}
- .modal-media{min-height:260px}.modal-body{padding:20px}.fab-stack{right:14px;bottom:14px}
+ .wrap{width:calc(100% - 24px)}
+ .header{min-height:76px;padding:7px 0;gap:8px}
+ .brand{gap:8px}
+ .logo{width:60px;height:60px;border-radius:11px}
+ .brand-text h1{font-size:20px;margin-bottom:3px}
+ .brand-text p{font-size:11.5px;line-height:1.25;max-width:205px}
+ .cart-btn{gap:5px;padding:9px 8px;border-radius:12px}
+ .cart-label{display:none}
+ #catalogo{padding-top:12px;scroll-margin-top:85px}
+ .section-head{margin-bottom:9px}.section-head h2{font-size:20px}
+ .section-head span{font-size:12px}
+ .controls{grid-template-columns:minmax(0,1fr) 105px;gap:7px;margin-bottom:9px}
+ .search{gap:6px;padding:0 9px}.search input{font-size:16px;padding:9px 0}
+ .sort{font-size:13px;padding:0 6px;min-height:39px}
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:11px;gap:6px;padding-bottom:1px}
+ .chips::-webkit-scrollbar{display:none}
+ .chip{padding:7px 10px;font-size:12px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .card{border-radius:18px}
+ .card-body{padding:10px}.title{font-size:14px;min-height:36px}.price{font-size:18px;margin:7px 0 10px}
+ .actions{grid-template-columns:minmax(0,1fr) auto;gap:5px}
+ .actions .btn{padding:9px 8px;font-size:12px;border-radius:9px}
+ .actions .btn-secondary{display:block}
+ .tag{top:7px;left:7px;font-size:10px;padding:4px 7px}
+ .modal-grid{grid-template-columns:1fr}
+ .modal-media{min-height:260px}.modal-body{padding:20px}.fab-stack{right:12px;bottom:12px}
+ .floating-wa{padding:11px 13px;font-size:13px}
 }
-@media (max-width:390px){.grid{grid-template-columns:1fr 1fr}.wrap{width:min(100% - 18px,1180px)}.mini-stats{grid-template-columns:1fr 1fr}}
+@media(max-width:360px){
+ .wrap{width:calc(100% - 18px)}
+ .logo{width:51px;height:51px}.brand-text h1{font-size:18px}
+ .brand-text p{font-size:11px}
+ .cart-btn{padding:8px 6px}
+ .card-body{padding:8px}.actions .btn{padding:8px 6px;font-size:11.5px}
+}
 </style>
 </head>
 <body>
 <header class="topbar">
   <div class="wrap header">
     <div class="brand">
-      <img class="logo" src="assets/logo.jpg" alt="LDEVENTOS">
-      <div class="hours">Abierto · 9:00 a. m. – 9:00 p. m.</div>
+      <img class="logo" src="assets/logo.jpg" alt="Logo LDEVENTOS" width="78" height="78">
+      <div class="brand-text">
+        <h1>LDEVENTOS</h1>
+        <p>Pirotecnia y efectos para tus celebraciones.</p>
+      </div>
     </div>
     <div class="header-spacer"></div>
-    <button class="cart-btn" id="openCart">🛒 Carrito <span class="badge" id="cartCount">0</span></button>
+    <button class="cart-btn" id="openCart" aria-label="Abrir carrito">🛒 <span class="cart-label">Carrito</span><span class="badge" id="cartCount">0</span></button>
   </div>
 </header>
 
 <main class="wrap">
-  <section class="hero">
-    <div class="hero-grid">
-      <div class="hero-card">
-        <span class="eyebrow">Catálogo online · LDEVENTOS</span>
-        <h1>Haz tu pedido<br>más rápido y fácil.</h1>
-        <p>Explora nuestros productos para celebraciones, agrega lo que necesites al carrito y envía tu pedido directamente por WhatsApp. También puedes filtrar por categoría con un toque.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary hero-btn" id="gotoCatalog" href="#catalogo">Ver catálogo</a>
-          <button class="btn btn-secondary hero-btn" id="heroWhatsapp">Hablar por WhatsApp</button>
-        </div>
-        <div class="hero-note">Atención personalizada, consulta disponibilidad y arma tu pedido en minutos.</div>
-        <div class="mini-stats">
-          <div class="stat"><strong id="statProducts">14</strong><span>productos</span></div>
-          <div class="stat"><strong id="statCategories">3</strong><span>categorías</span></div>
-          <div class="stat"><strong>9:00–9:00</strong><span>horario</span></div>
-          <div class="stat"><strong>WhatsApp</strong><span>respuesta rápida</span></div>
-        </div>
-      </div>
-      <div class="quick-info">
-        <div class="info-tile"><div class="icon">💬</div><div><b>Pide por WhatsApp</b><span>Envíanos tu pedido y confirma disponibilidad en un solo chat.</span></div></div>
-        <div class="info-tile"><div class="icon">🛒</div><div><b>Carrito inteligente</b><span>Agrega varios productos y envía el total automáticamente.</span></div></div>
-        <div class="info-tile"><div class="icon">🎉</div><div><b>Variedad para eventos</b><span>Encuentra cajas, efectos para eventos y productos de revelación de género.</span></div></div>
-        <div class="info-tile"><div class="icon">🕘</div><div><b>Horario</b><span>Todos los días · 9:00 a. m. – 9:00 p. m.</span></div></div>
-      </div>
+  <section id="catalogo" aria-label="Catálogo de productos">
+    <div class="section-head">
+      <h2>Catálogo</h2>
+      <span id="resultCount" aria-live="polite"></span>
     </div>
-    <div class="service-strip">
-      <button class="action-pill" data-quickcat="Todos">✨ Ver todo</button>
-      <button class="action-pill" data-quickcat="Cajas">🎆 Cajas</button>
-      <button class="action-pill" data-quickcat="Efectos para eventos">💫 Efectos para eventos</button>
-      <button class="action-pill" data-quickcat="Revelación de género">👶 Revelación de género</button>
-    </div>
-  </section>
-
-  <section id="catalogo">
-    <div class="help-banner"><div><b>Tip:</b> Toca <strong>“Ver”</strong> para abrir la foto grande y, si está disponible, el video del producto.</div><span>Compra más fácil, rápida e interactiva.</span></div>
-    <div class="section-panel">
     <div class="controls">
-      <label class="search">🔎 <input id="search" placeholder="Buscar producto..." autocomplete="off"></label>
-      <select id="sort" class="sort">
-        <option value="default">Orden predeterminado</option>
-        <option value="priceAsc">Precio: menor a mayor</option>
-        <option value="priceDesc">Precio: mayor a menor</option>
+      <label class="search">🔎 <input id="search" aria-label="Buscar producto" placeholder="Buscar producto..." autocomplete="off"></label>
+      <select id="sort" class="sort" aria-label="Ordenar productos">
+        <option value="default">Ordenar</option>
+        <option value="priceAsc">Precio ↑</option>
+        <option value="priceDesc">Precio ↓</option>
         <option value="name">Nombre A–Z</option>
       </select>
     </div>
-    <div class="chips" id="chips"></div>
-    <div class="section-head">
-      <h2>Productos</h2>
-      <span id="resultCount"></span>
-    </div>
+    <div class="chips" id="chips" aria-label="Filtrar por categoría"></div>
     <div class="grid" id="grid"></div>
     <div class="empty" id="empty">No encontramos productos con esos filtros.</div>
-    </div>
   </section>
 </main>
 
@@ -425,7 +383,8 @@ function categories(){
 }
 
 function renderChips(){
-  $("#chips").innerHTML = categories().map(c => `<button class="chip ${c===category?"active":""}" data-cat="${c}">${c}</button>`).join("");
+  const labels={"Todos":"Todos","Cajas":"Cajas","Efectos para eventos":"Pirotecnia fría","Revelación de género":"Revelación"};
+  $("#chips").innerHTML = categories().map(c => `<button class="chip ${c===category?"active":""}" data-cat="${c}" aria-pressed="${c===category}">${labels[c] || c}</button>`).join("");
   document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{ category=b.dataset.cat; renderChips(); renderProducts(); });
 }
 
@@ -507,27 +466,6 @@ function renderCart(){
 }
 
 
-function updateStats(){
-  const totalProducts = PRODUCTS.length;
-  const totalCategories = categories().length - 1;
-  const productsEl = document.getElementById("statProducts");
-  const categoriesEl = document.getElementById("statCategories");
-  if(productsEl) productsEl.textContent = totalProducts;
-  if(categoriesEl) categoriesEl.textContent = totalCategories;
-}
-
-function selectCategory(cat){
-  category = cat;
-  renderChips();
-  renderProducts();
-  document.getElementById("catalogo")?.scrollIntoView({behavior:"smooth", block:"start"});
-}
-
-function openWhatsAppIntro(){
-  const msg = encodeURIComponent("Hola LDEVENTOS 👋 Quiero información sobre sus productos.");
-  window.open(`https://wa.me/${WHATSAPP}?text=${msg}`,"_blank");
-}
-
 function handleScrollUI(){
   const topBtn = document.getElementById("goTop");
   if(!topBtn) return;
@@ -600,11 +538,9 @@ $("#sendWhatsapp").onclick=()=>{
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(lines.join("\n"))}`,"_blank");
 };
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll();});
-$("#heroWhatsapp").onclick=openWhatsAppIntro;
 $("#goTop").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
-document.querySelectorAll("[data-quickcat]").forEach(b=>b.onclick=()=>selectCategory(b.dataset.quickcat));
 window.addEventListener("scroll",handleScrollUI,{passive:true});
-updateStats(); saveCart(); renderChips(); renderProducts(); renderCart(); handleScrollUI();
+saveCart(); renderChips(); renderProducts(); renderCart(); handleScrollUI();
 </script>
 </body>
 </html>
